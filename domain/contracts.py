@@ -11,7 +11,7 @@ class PatternStrategy(ABC):
     @abstractmethod
     def generate(self) -> RenderedPattern:
         """Generate a text pattern."""
-        raise NotImplementedError
+
 
 
 class PatternRenderer(ABC):
@@ -20,4 +20,4 @@ class PatternRenderer(ABC):
     @abstractmethod
     def render(self, pattern: RenderedPattern) -> None:
         """Render a generated pattern."""
-        raise NotImplementedError
+
